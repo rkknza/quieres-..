@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Danae, ¿quieres ser mi novia?</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="sparkle-layer" aria-hidden="true"></div>
+    <div class="petal-field" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Volver al inicio">
+        <span class="brand-mark">R</span>
+        <span>Renzo para Danae</span>
+      </a>
+      <nav class="nav-links" aria-label="Secciones de la pagina">
+        <a href="#recuerdos">Recuerdos</a>
+        <a href="#razones">Razones</a>
+        <a href="#pregunta">La pregunta</a>
+      </nav>
+      <button class="music-button" id="musicButton" type="button" aria-pressed="false">
+        <span class="music-icon" aria-hidden="true">♪</span>
+        <span class="music-label">Musica</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            class="hero-photo hero-photo-main"
+            src="assets/kitty-heart.jpg"
+            alt=""
+          />
+          <img
+            class="hero-photo hero-photo-small one"
+            src="assets/kitty-teamo.jpg"
+            alt=""
+          />
+          <img
+            class="hero-photo hero-photo-small two"
+            src="assets/hero-small-2.svg"
+            alt=""
+          />
+        </div>
+
+        <div class="hero-copy">
+          <p class="eyebrow">Una pagina hecha con todo mi carino</p>
+          <h1>Danae, ¿quieres ser mi novia?</h1>
+          <p class="hero-text">
+            Soy Renzo, y queria hacerte algo bonito, rosita, suave y lleno de detalles
+            para decirte que contigo todo se siente mas especial.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#pregunta">Responder ahora</a>
+            <button class="secondary-action" type="button" id="surpriseButton">Abrir sorpresa</button>
+          </div>
+        </div>
+
+        <div class="floating-note" id="floatingNote">
+          <span>Para Danae</span>
+          <strong>Mi parte favorita del dia</strong>
+        </div>
+      </section>
+
+      <section class="love-counter" aria-label="Contadores romanticos">
+        <div class="counter-item">
+          <span class="counter-number" data-count="100">0</span>
+          <span class="counter-label">sonrisas que quiero darte</span>
+        </div>
+        <div class="counter-item">
+          <span class="counter-number" data-count="365">0</span>
+          <span class="counter-label">dias pensando en detalles</span>
+        </div>
+        <div class="counter-item">
+          <span class="counter-number" data-count="1">0</span>
+          <span class="counter-label">pregunta importante</span>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="recuerdos">
+        <div class="section-heading">
+          <p class="eyebrow">Un mini universo para nosotros</p>
+          <h2>Momentos que se sienten como pelicula</h2>
+          <p>
+            No necesitaba una pagina normal. Necesitaba una que pareciera escrita
+            con nervios, ilusion y muchas ganas de verte sonreir.
+          </p>
+        </div>
+
+        <div class="memory-grid">
+          <article class="memory-card tall">
+            <img
+              src="assets/memory-1.svg"
+              alt="Ilustracion romantica en tonos rosados"
+            />
+            <div>
+              <span>01</span>
+              <h3>Cuando pienso en ti</h3>
+              <p>Todo se vuelve mas tranquilo, mas bonito y mas facil de imaginar.</p>
+            </div>
+          </article>
+
+          <article class="memory-card">
+            <img
+              src="assets/memory-2.svg"
+              alt="Flores rosadas bajo luz suave"
+            />
+            <div>
+              <span>02</span>
+              <h3>Detalles rositas</h3>
+              <p>Porque lo bonito tambien puede sentirse enorme cuando es para ti.</p>
+            </div>
+          </article>
+
+          <article class="memory-card">
+            <img
+              src="assets/memory-3.svg"
+              alt="Luces romanticas ilustradas en una noche especial"
+            />
+            <div>
+              <span>03</span>
+              <h3>Luces y nervios</h3>
+              <p>Hay preguntas que dan miedo porque importan de verdad.</p>
+            </div>
+          </article>
+
+          <article class="memory-card wide">
+            <img
+              src="assets/memory-4.svg"
+              alt="Cielo rosado ilustrado al atardecer"
+            />
+            <div>
+              <span>04</span>
+              <h3>Si me dices que si</h3>
+              <p>Prometo cuidar este inicio con paciencia, alegria y mucho amor.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="reasons-section" id="razones">
+        <div class="section-heading compact">
+          <p class="eyebrow">Razones pequeñitas, sentimiento gigante</p>
+          <h2>Por que me gustas, Danae</h2>
+        </div>
+
+        <div class="reason-board">
+          <button class="reason-chip active" type="button" data-reason="0">Tu forma de ser</button>
+          <button class="reason-chip" type="button" data-reason="1">Tu sonrisa</button>
+          <button class="reason-chip" type="button" data-reason="2">Tu energia</button>
+          <button class="reason-chip" type="button" data-reason="3">Lo que despiertas</button>
+        </div>
+
+        <article class="reason-display" id="reasonDisplay">
+          <img
+            id="reasonImage"
+            src="assets/kitty-heart.jpg"
+            alt="Hello Kitty sosteniendo un corazon rosado"
+          />
+          <div class="reason-text">
+            <span id="reasonTag">Razón 1</span>
+            <h3 id="reasonTitle">Tu forma de ser</h3>
+            <p id="reasonBody">
+              Me gusta como haces que las cosas simples tengan otro brillo. Hay algo
+              en ti que se siente sincero, lindo y dificil de olvidar.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section class="letter-section">
+        <div class="letter-panel">
+          <p class="eyebrow">Carta abierta</p>
+          <h2>Danae, esto va de mi corazon al tuyo</h2>
+          <p>
+            No queria preguntarte de cualquier manera. Queria que sintieras que esta
+            pregunta viene con tiempo, con intencion y con ese nervio bonito de cuando
+            alguien te importa mucho.
+          </p>
+          <p>
+            Me gustas. Me gusta pensarte, hablar contigo, imaginar planes, reirme de
+            cosas pequenas y sentir que contigo hay una historia que podria empezar
+            de una forma preciosa.
+          </p>
+          <button class="sealed-button" type="button" id="letterButton">Leer mensaje secreto</button>
+          <p class="secret-message" id="secretMessage">
+            Danae, si aceptas, prometo hacerte sentir elegida, escuchada y querida.
+          </p>
+        </div>
+        <div class="letter-images" aria-hidden="true">
+          <img
+            src="assets/kitty-heart.jpg"
+            alt=""
+          />
+          <img
+            src="assets/letter-2.svg"
+            alt=""
+          />
+        </div>
+      </section>
+
+      <section class="proposal-section" id="pregunta">
+        <div class="proposal-inner">
+          <p class="eyebrow">La pregunta oficial</p>
+          <h2>Danae, ¿quieres ser mi novia?</h2>
+          <p>
+            Puedes responder con el boton bonito. El otro boton es timido y no se
+            deja atrapar tan facil.
+          </p>
+
+          <div class="proposal-stage" id="proposalStage">
+            <button class="yes-button" id="yesButton" type="button">Si, Renzo ♡</button>
+            <button class="no-button" id="noButton" type="button">No</button>
+          </div>
+
+          <div class="answer-panel" id="answerPanel" aria-live="polite">
+            <h3>¡Sabia que este momento iba a ser hermoso!</h3>
+            <p>
+              Renzo y Danae suena a historia bonita. Ahora falta celebrarlo con una
+              sonrisa, una cancion y un abrazo enorme.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <audio id="romanticAudio" src="assets/cancion-de-amor.wav" preload="auto" loop></audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>

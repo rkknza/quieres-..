@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+<defs>
+<radialGradient id="g5" cx="50%" cy="40%" r="70%">
+<stop offset="0%" stop-color="#fff4f8"/>
+<stop offset="100%" stop-color="#ff9fc3"/>
+</radialGradient>
+</defs>
+<rect width="500" height="500" fill="url(#g5)"/>
+<g fill="#ee4f8f">
+<path d="M250 380 C130 300 70 240 70 175 C70 125 110 92 155 92 C190 92 220 112 250 150 C280 112 310 92 345 92 C390 92 430 125 430 175 C430 240 370 300 250 380 Z"/>
+</g>
+<g fill="#fff" opacity="0.75">
+<circle cx="120" cy="120" r="8"/>
+<circle cx="380" cy="150" r="6"/>
+<circle cx="410" cy="90" r="4"/>
+<circle cx="90" cy="220" r="5"/>
+</g>
+</svg>
